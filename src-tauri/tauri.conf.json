@@ -31,6 +31,10 @@
       "icons/128x128@2x.png",
       "icons/icon.icns",
       "icons/icon.ico"
-    ]
+    ],
+    "category": "Utility",
+    "shortDescription": "Local encrypted password manager",
+    "longDescription": "Umbra Pass is a local encrypted password manager built with Tauri v2, Rust and React.",
+    "copyright": "Copyright © 2026 JCMB"
   }
 }

@@ -4,7 +4,9 @@ use aes_gcm::{
 };
 use argon2::{Argon2, Params, Version};
 use rand::{RngCore, thread_rng};
+#[cfg(target_os = "windows")]
 use std::ptr;
+#[cfg(target_os = "windows")]
 use std::slice;
 
 // Windows Data Protection API (DPAPI) FFI Definitions
